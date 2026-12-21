@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stellar RAG Agent — pay per answer</title><style>body{font-family:system-ui;max-width:760px;margin:40px auto;padding:0 16px;line-height:1.6}code{background:#f0f0f0;padding:2px 6px;border-radius:4px}.card{border:1px solid #ddd;border-radius:12px;padding:16px;margin:16px 0}</style></head>
+<body><h1>⭐ Stellar RAG Agent</h1><p>Ask a question, get a cited answer, and the agent pays <b>0.01 testnet XLM</b> per answer — the payment memo commits the answer hash on-chain (x402-style per-request payment).</p>
+<div class="card"><h3>Verified testnet transaction</h3><p>Tx: <a href="https://stellar.expert/explorer/testnet/tx/d94ecb3e3709369c146974e56be586d8c05f4240d2cae538c59075110250d05b">d94ecb3e…d05b</a><br>Payer: <code>GBFDISYU…MYMFI</code> → Payee: <code>GAVKVPVB…KW3</code><br>Memo (answer hash): <code>f6a63a63134e4221880f6aba8eff</code></p></div>
+<div class="card"><h3>Run it</h3><pre>python3 -m venv .venv && .venv/bin/pip install stellar-sdk
+.venv/bin/python agent.py --pay "How do agents pay for APIs on Stellar?"</pre><p>Zero real funds: Friendbot testnet XLM only.</p></div>
+</body></html>
